@@ -1,0 +1,8 @@
+no-network
+mame -nothrottle
+seconds 20
+timeout 240
+put $PACMANIA_NEX /games/pm/PacMania.nex
+put $PACMANIA_ORIGINAL /games/pm/Pac-Mania.dsk
+autostart CD "/games/pm"
+autostart .nexload PacMania.nex

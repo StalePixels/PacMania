@@ -1,0 +1,7 @@
+seconds 90
+timeout 200
+put $PACMANIA_NEX /games/pm/PacMania.nex
+autostart CD "/games/pm"
+autostart .nexload PacMania.nex
+live cdn.nextbestnetwork.com
+check /games/pm/Pac-Mania.dsk $PACMANIA_ORIGINAL

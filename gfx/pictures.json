@@ -1,0 +1,533 @@
+{
+ "regions": [
+  {
+   "name": "program",
+   "page": 48,
+   "first": "0x6000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 15232,
+     "length": 4480
+    },
+    {
+     "file": 1,
+     "offset": 19968,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 24832,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 29696,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 34560,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 39424,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 44288,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 49152,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 54016,
+     "length": 4224
+    }
+   ]
+  },
+  {
+   "name": "music",
+   "page": 53,
+   "first": "0xC000",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 8576,
+     "length": 73
+    },
+    {
+     "file": 1,
+     "offset": 8649,
+     "length": 1335
+    },
+    {
+     "file": 1,
+     "offset": 10240,
+     "length": 3092
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "panel",
+   "region": "program",
+   "page": 64,
+   "pages": 6,
+   "pictures": [
+    "panel"
+   ]
+  },
+  {
+   "name": "main",
+   "region": "program",
+   "page": 54,
+   "pages": 6,
+   "pictures": [
+    "things",
+    "text",
+    "maze"
+   ]
+  },
+  {
+   "name": "music",
+   "region": "music",
+   "page": 60,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [
+  {
+   "name": "common",
+   "first": 0,
+   "count": 128
+  },
+  {
+   "name": "things",
+   "first": 0,
+   "count": 256
+  },
+  {
+   "name": "maze",
+   "first": 128,
+   "count": 64
+  }
+ ],
+ "pictures": [
+  {
+   "id": "things/00",
+   "region": "program",
+   "address": "0xBB38",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 16,
+   "count": 32,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/20",
+   "region": "program",
+   "address": "0xBF38",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 16,
+   "count": 32,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/40",
+   "region": "program",
+   "address": "0xC338",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 16,
+   "count": 22,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "things/points",
+   "region": "program",
+   "address": "0xCBB8",
+   "kind": "font",
+   "width_bytes": 2,
+   "height": 8,
+   "count": 16,
+   "sets": [
+    "things"
+   ]
+  },
+  {
+   "id": "text/font",
+   "region": "program",
+   "address": "0x844A",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 62,
+   "sets": [
+    "common"
+   ]
+  },
+  {
+   "id": "maze/00",
+   "region": "program",
+   "address": "0xF800",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 128,
+   "sets": [
+    "maze"
+   ]
+  },
+  {
+   "id": "maze/80",
+   "region": "program",
+   "address": "0xFC00",
+   "kind": "font",
+   "width_bytes": 1,
+   "height": 8,
+   "count": 11,
+   "sets": [
+    "maze"
+   ]
+  },
+  {
+   "id": "panel/screen",
+   "region": "program",
+   "address": "0xD000",
+   "kind": "screen",
+   "sets": [
+    "common"
+   ]
+  }
+ ],
+ "data": [
+  {
+   "id": "maze1_blocks",
+   "region": "program",
+   "address": "0x612F",
+   "length": 768
+  },
+  {
+   "id": "maze1_map",
+   "region": "program",
+   "address": "0x642F",
+   "length": 336
+  },
+  {
+   "id": "maze2_blocks",
+   "region": "program",
+   "address": "0x657F",
+   "length": 1312
+  },
+  {
+   "id": "maze2_map",
+   "region": "program",
+   "address": "0x6A9F",
+   "length": 344
+  },
+  {
+   "id": "maze3_blocks",
+   "region": "program",
+   "address": "0x6BF7",
+   "length": 904
+  },
+  {
+   "id": "maze3_map",
+   "region": "program",
+   "address": "0x6F7F",
+   "length": 328
+  },
+  {
+   "id": "maze4_blocks",
+   "region": "program",
+   "address": "0x70C7",
+   "length": 608
+  },
+  {
+   "id": "maze4_map",
+   "region": "program",
+   "address": "0x7327",
+   "length": 384
+  },
+  {
+   "id": "text_pause",
+   "region": "program",
+   "address": "0x7594",
+   "length": 22
+  },
+  {
+   "id": "text_replay",
+   "region": "program",
+   "address": "0x75D8",
+   "length": 55
+  },
+  {
+   "id": "text_credits",
+   "region": "program",
+   "address": "0x7642",
+   "length": 10
+  },
+  {
+   "id": "screen_title_colours",
+   "region": "program",
+   "address": "0x764D",
+   "length": 22
+  },
+  {
+   "id": "screen_name_colours",
+   "region": "program",
+   "address": "0x7663",
+   "length": 22
+  },
+  {
+   "id": "rules_first_rounds",
+   "region": "program",
+   "address": "0x78B2",
+   "length": 4
+  },
+  {
+   "id": "scene_table",
+   "region": "program",
+   "address": "0x791D",
+   "length": 16
+  },
+  {
+   "id": "scene_chase",
+   "region": "program",
+   "address": "0x792D",
+   "length": 16
+  },
+  {
+   "id": "scene_eaten",
+   "region": "program",
+   "address": "0x79BF",
+   "length": 21
+  },
+  {
+   "id": "scene_park_floor",
+   "region": "program",
+   "address": "0x7AB3",
+   "length": 18
+  },
+  {
+   "id": "scene_park",
+   "region": "program",
+   "address": "0x7BA0",
+   "length": 56
+  },
+  {
+   "id": "text_scenes",
+   "region": "program",
+   "address": "0x7BD8",
+   "length": 273
+  },
+  {
+   "id": "scene_floor",
+   "region": "program",
+   "address": "0x7D3F",
+   "length": 4
+  },
+  {
+   "id": "text_round_end",
+   "region": "program",
+   "address": "0x7E4C",
+   "length": 127
+  },
+  {
+   "id": "text_press_fire",
+   "region": "program",
+   "address": "0x7EFB",
+   "length": 18
+  },
+  {
+   "id": "text_finished",
+   "region": "program",
+   "address": "0x7F48",
+   "length": 151
+  },
+  {
+   "id": "rules_rounds",
+   "region": "program",
+   "address": "0x7FDF",
+   "length": 152
+  },
+  {
+   "id": "screen_round_places",
+   "region": "program",
+   "address": "0x8077",
+   "length": 8
+  },
+  {
+   "id": "text_over",
+   "region": "program",
+   "address": "0x8105",
+   "length": 22
+  },
+  {
+   "id": "text_title",
+   "region": "program",
+   "address": "0x811B",
+   "length": 342
+  },
+  {
+   "id": "text_targets",
+   "region": "program",
+   "address": "0x8271",
+   "length": 48
+  },
+  {
+   "id": "text_choose",
+   "region": "program",
+   "address": "0x82A1",
+   "length": 179
+  },
+  {
+   "id": "screen_choose",
+   "region": "program",
+   "address": "0x8354",
+   "length": 132
+  },
+  {
+   "id": "rules_targets",
+   "region": "program",
+   "address": "0x83D8",
+   "length": 114
+  },
+  {
+   "id": "rules_death",
+   "region": "program",
+   "address": "0x8967",
+   "length": 23
+  },
+  {
+   "id": "screen_pill_masks",
+   "region": "program",
+   "address": "0x8BE1",
+   "length": 4
+  },
+  {
+   "id": "things_walk",
+   "region": "program",
+   "address": "0x8CC3",
+   "length": 8
+  },
+  {
+   "id": "rules_jump",
+   "region": "program",
+   "address": "0x8CCB",
+   "length": 24
+  },
+  {
+   "id": "rules_places",
+   "region": "program",
+   "address": "0x8FBF",
+   "length": 64
+  },
+  {
+   "id": "rules_ghost_states",
+   "region": "program",
+   "address": "0x90FE",
+   "length": 14
+  },
+  {
+   "id": "rules_ghost_ways",
+   "region": "program",
+   "address": "0x910C",
+   "length": 8
+  },
+  {
+   "id": "rules_ghost_born",
+   "region": "program",
+   "address": "0x9431",
+   "length": 11
+  },
+  {
+   "id": "rules_item_scores",
+   "region": "program",
+   "address": "0x9665",
+   "length": 22
+  },
+  {
+   "id": "maze1_hints",
+   "region": "program",
+   "address": "0xB1A7",
+   "length": 80
+  },
+  {
+   "id": "maze2_hints",
+   "region": "program",
+   "address": "0xB1F7",
+   "length": 70
+  },
+  {
+   "id": "maze3_hints",
+   "region": "program",
+   "address": "0xB23D",
+   "length": 94
+  },
+  {
+   "id": "maze4_hints",
+   "region": "program",
+   "address": "0xB29B",
+   "length": 70
+  },
+  {
+   "id": "things_mask_of",
+   "region": "program",
+   "address": "0xB418",
+   "length": 86
+  },
+  {
+   "id": "text_extend",
+   "region": "program",
+   "address": "0xB5DC",
+   "length": 10
+  },
+  {
+   "id": "rules_tens",
+   "region": "program",
+   "address": "0xB6EA",
+   "length": 24
+  },
+  {
+   "id": "text_scores",
+   "region": "program",
+   "address": "0xB91C",
+   "length": 137
+  },
+  {
+   "id": "rules_scores",
+   "region": "program",
+   "address": "0xB9F6",
+   "length": 77
+  },
+  {
+   "id": "sound_walk",
+   "region": "program",
+   "address": "0xBABC",
+   "length": 17
+  },
+  {
+   "id": "sound_effects",
+   "region": "program",
+   "address": "0xBB24",
+   "length": 12
+  }
+ ]
+}
