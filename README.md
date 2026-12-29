@@ -4,9 +4,19 @@ A mod of the Spectrum game Pac-Mania for the ZX Spectrum Next, with 256-colour p
 
 Pac-Man is back in four mazes that are too large for the screen. Eat every pill, and jump over the ghosts that you cannot avoid. From round 4 on, some of them jump too. The rules, the mazes, the texts, the tunes and the speed are those of the original of 1988.
 
+In the original, a ghost has the colour of the round. Here each of the six has a colour of its own.
+
 <img src="docs/screenshots/block-town.png" width="256" height="192" alt="Three ghosts run after Pac-Man in Block Town"> <img src="docs/screenshots/sandbox-land.png" width="256" height="192" alt="Pac-Man and two ghosts between the pyramids of Sandbox Land"> <img src="docs/screenshots/jungly-steps.png" width="256" height="192" alt="Pac-Man on the steps of the last maze, with two ghosts below him">
 
-In the original, a ghost has the colour of the round. Here each of the six has a colour of its own.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Pac-Mania Enhancer](https://spun.nextbestnetwork.com/catalogue/ta1h0m). On a Next with SPUN:
+
+```
+.spun get ta1h0m
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ta1h0m/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/pac_mania](https://www.stalepixels.com/dev/spooge/pac_mania/).
 
 ## Start it
 
